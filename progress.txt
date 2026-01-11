@@ -1,0 +1,12 @@
+## Progress Log
+
+### 2026-01-11: Step 1 - Create Gemfile
+- Created Gemfile with all required dependencies:
+  - sinatra
+  - sqlite3
+  - rackup
+  - puma
+  - minitest (test group)
+  - rack-test (test group)
+- Ran `bundle install` successfully - all 17 gems installed
+- Status: COMPLETE
