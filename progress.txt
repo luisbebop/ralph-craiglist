@@ -10,3 +10,22 @@
   - rack-test (test group)
 - Ran `bundle install` successfully - all 17 gems installed
 - Status: COMPLETE
+
+### 2026-01-11: Step 2 - Create app.rb
+- Created single-file Sinatra application with:
+  - SQLite3 database setup with listings table
+  - All 6 categories: community, housing, jobs, for-sale, services, gigs
+  - Helper methods: generate_token, time_ago, format_category, h (escape HTML)
+  - Routes:
+    - GET / - Homepage with categories + recent listings
+    - GET /category/:name - List verified ads in category
+    - GET /post - Form to create new listing
+    - POST /post - Submit new listing with validation
+    - GET /verify/:token - Verify listing by token
+    - GET /listing/:id - View single verified listing
+    - GET /search - Search verified listings
+    - GET /delete/:id/:token - Delete listing with token
+  - Inline ERB templates with Craigslist-inspired styling
+- Verified syntax check passes (ruby -c app.rb)
+- Verified app starts correctly on port 4567
+- Status: COMPLETE
