@@ -131,7 +131,7 @@ Single file containing:
 ### Step 3: Create seed.rb ✅
 Script to populate database with 30 sample Brazilian listings (5 per category).
 
-### Step 4: Create test_app.rb
+### Step 4: Create test_app.rb ✅
 Minitest + Rack::Test suite covering all routes and edge cases.
 
 ## Seed Data (Brazilian Cities)

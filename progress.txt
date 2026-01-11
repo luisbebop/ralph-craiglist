@@ -39,3 +39,18 @@
 - Verified syntax check passes (ruby -c seed.rb)
 - Ran script successfully: "Seeded 30 listings successfully!"
 - Status: COMPLETE
+
+### 2026-01-11: Step 4 - Create test_app.rb
+- Created comprehensive test suite with Minitest + Rack::Test
+- Uses separate test database (test_ralph.db) to avoid affecting production data
+- 31 tests with 139 assertions covering all routes and edge cases:
+  - Homepage Tests (4): loads, shows categories, shows recent listings, hides unverified
+  - Category Tests (4): loads, shows only verified, filters correctly, invalid returns 404
+  - Posting Tests (5): form loads, creates listing, returns verification link, validates required fields
+  - Verification Tests (3): valid token works, invalid token returns 404, verified listing appears
+  - Listing Detail Tests (3): loads, unverified not accessible, nonexistent returns 404
+  - Search Tests (6): finds matching, searches description, only verified, empty query shows all, no results message
+  - Delete Tests (3): valid token deletes, invalid token rejected, nonexistent listing returns 404
+  - Integration Tests (2): full posting flow, HTML escaping (XSS prevention)
+- All tests pass: 31 runs, 139 assertions, 0 failures, 0 errors
+- Status: COMPLETE
